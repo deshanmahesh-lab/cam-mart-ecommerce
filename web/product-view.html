@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>PRODUCT VIEW</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="asserts/css/bootstrap.css"/>
+        <link rel="stylesheet" href="asserts/css/style.css"/>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+
+    </head>
+    <body onload="loadProduct()" >
+
+        <div class="col-12 p-0 m-0" id="nav-set"></div>
+
+        <div class="container-fluidn mt-5" >
+
+            <div class="col-12 d-flex justify-content-center row" >
+
+                <div class="col-10 col-lg-9 shadow-product-img rounded-3">
+                    <div class="row">
+
+                        <div class="col-12 col-lg-6 d-flex align-items-center flex-column " >
+
+                            <div class="col-12 d-flex justify-content-center align-items-center h-60-fix " >
+                                <img src="asserts/image/Samsung-Galaxy-S24-Series.webp" id="img-main" class="h-75 " alt="Image Download Error"/>
+                            </div>
+
+                            <div class="col-12 d-flex justify-content-center mt-3" >
+
+                                <div class="col-2  m-2 d-flex justify-content-center align-items-center" onclick="changeImage(1)" ><img id="img-sub-1" src="asserts/image/silver-1.webp" class="product-view-img-width" alt="alt"/></div>
+                                <div class="col-2  m-2 d-flex justify-content-center align-items-center" onclick="changeImage(2)" ><img id="img-sub-2" src="asserts/image/apple-iphone-12-2.webp" class="product-view-img-width" alt="alt"/></div>
+                                <div class="col-2  m-2 d-flex justify-content-center align-items-center" onclick="changeImage(3)" ><img id="img-sub-3" src="asserts/image/Samsung-Galaxy-S24-Series.webp" class="product-view-img-width" alt="alt"/></div>
+                                <div class="col-2  m-2 d-flex justify-content-center align-items-center" onclick="changeImage(4)" ><img id="img-sub-4" src="asserts/image/Samsung-Galaxy-S24-Series.webp" class="product-view-img-width" alt="alt"/></div>
+                                <div class="col-2  m-2 d-flex justify-content-center align-items-center" onclick="changeImage(5)" ><img id="img-sub-5" src="asserts/image/Samsung-Galaxy-S24-Series.webp" class="product-view-img-width" alt="alt"/></div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-12 col-lg-6 single_body">
+                            <div class="row justify-content-center">
+
+                                <div class="col-12 col-lg-11 single_body">
+
+                                    <h6 class="mb-5 mt-3">Published ON : <span id="date-time" ></span></h6>
+
+                                    <h2 class="mt-5 text-break fw-bold" id="title" >Apple iPhone 15 Pro Max - EvoStore</h2>
+
+                                    <h6 class="my-2">Brand : <span id="brand" >Nike</span></h6>
+
+                                    <div class="col-12" >
+                                        <h2 class="mt-4" >Rs.&nbsp;<span id="price" class="text-black">220,000.00</span>&nbsp;&nbsp;&nbsp;Rs.&nbsp;<span id="discount" class="text-decoration-line-through text-danger">Rs.250,000</span>&nbsp;&nbsp;OFF</h2>
+                                    </div>
+
+                                    <h6 class="mt-4" >Sold : <span id="sold" >0</span></h6>
+                                    <h6 class="my-1"  >Available Quantity : <span id="qty" >25</span></h6>
+
+                                    <p class="p-0 mt-4 fs-6">Quantity <button class="btn btn-outline-secondary m-2" onclick="quantityMinus()" ><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-dash" viewBox="0 0 16 16">
+                                            <path d="M4 8a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7A.5.5 0 0 1 4 8"/>
+                                            </svg></button><span class="fw-bold fs-5 " id="use-qty" >1</span><button class="btn btn-outline-secondary m-2" onclick="quantityPlus()" ><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-plus" viewBox="0 0 16 16">
+                                            <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"/>
+                                            </svg></button>                  
+                                    </p>                 
+
+                                    <div class="col-12 row justify-content-center align-items-center column-gap-4 m-0 p-0 mt-5 mb-5 mb-lg-0">
+                                        <button class="btn btn-secondary col-12 col-lg-8 m-2 m-lg-0 text-uppercase fw-bold" id="add-to-cart">Add to Cart</button>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-12 d-flex  align-items-center my-5 flex-column" >
+
+
+                <div class=" col-10 text-center d-none">
+
+                    <p class=" fs-1 fw-bold m-0 p-0" id="review-container" >
+                        <span id="review" >4.3</span>
+                        <span class="text-warning" >
+                            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                            <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                            </svg>
+                        </span> 
+                        <span class="fs-6 fw-light" >
+                            <span id="review-count" >8</span> VOTES</span>
+                    </p>
+
+                </div>
+
+                <!--
+                                <div class="co-11 d-flex align-items-center justify-content-center column-gap-3 m-4" >
+                
+                                    <button class="border-white bg-white shadow-none shadow " id="s1" onclick="star1(true)" ><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-star-fill  p-0 m-0" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                        </svg></button>            
+                                    <button class="border-white bg-white shadow-none shadow"  id="s2" onclick="star2(true)" ><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-star-fill p-0 m-0" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                        </svg></button>            
+                                    <button class="border-white bg-white shadow-none shadow" id="s3" onclick="star3(true)" ><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-star-fill p-0 m-0" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                        </svg></button>            
+                                    <button class="border-white bg-white shadow-none shadow" id="s4" onclick="star4(true)" ><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-star-fill p-0 m-0" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                        </svg></button>           
+                                    <button class="border-white bg-white shadow-none shadow" id="s5" onclick="star5(true)" ><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-star-fill p-0 m-0" viewBox="0 0 16 16">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                        </svg></button>
+                
+                                </div>-->
+
+
+
+                <div class="col-11 d-flex align-items-center my-1 flex-column">
+                    <div class="col-10 single_body fs-6 my-3 p-4 rounded-3 text-break text-center" >
+                        <h4 class="mb-4 text-uppercase">Description</h4>
+                        <span id="description"></span>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+
+
+
+
+            <h3 class="text-center mb-4" >More Form Store</h3>
+
+            <div class="col-12 d-flex justify-content-center row mb-5" id="product-container">
+
+                <a href="#" class="card m-3 text-decoration-none" style="width: 18rem;" id="product">
+                    <img src="asserts/image/silver-1.webp" class="card-img-top m-2 p-0" id="product-image" alt="...">
+                    <div class="card-body">
+                        <hr/>
+                        <div class="fw-bold fs-5 m-2" id="product-title" >iPhone 15 Pro Black 256GB</div>
+
+                        <div class="col-12 d-flex  mb-2" > 
+                            <div class="mx-2 fs-5 text-decoration-none col-auto m-2">Rs. <span id="product-discount" >4442</span></div>
+                            <div  class="text-danger fs-5 m-2 text-decoration-line-through col-auto" id="product-price-div"  ><span id="product-price" >1200</span></div> 
+                        </div>
+
+                        <!--                        <div class="d-flex m-2" >
+                                                    <div class="p-0 m-1"  ><span id="product-review" ></span> (<span id="product-review-count" ></span>)</div>
+                                                    <div><i class="bi bi-star-fill text-warning p-0 mt-1"></i></div>
+                                                </div>-->
+                    </div>
+                </a>
+
+
+            </div>
+
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+        <script src="asserts/js/LoadUser.js"></script>
+        <script src="asserts/js/product-view.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    </body>
+</html>

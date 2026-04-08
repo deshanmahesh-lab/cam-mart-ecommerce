@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>ORDER HISTORY</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="asserts/css/bootstrap.css"/>
+        <link rel="stylesheet" href="asserts/css/style.css"/>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+
+    </head>
+    <body onload="loadNav()" >
+
+        <div class="col-12 p-0 m-0" id="nav-set"></div>
+
+        <div class="container-fluid" >
+
+            <div class="col-12" id="order-container" >
+
+                <div class="row">
+
+                    <div class="col-12 mt-3" id="order">
+
+                        <div class="row justify-content-center text-center">
+
+                            <div class="col-1 border-end border-2">
+                                <div class="row">
+                                    <span class="fs-5 col-12 text-uppercase fw-bold text-black mb-3">Order Id</span>
+                                    <span class="fs-5 col-12" id="id" >1</span>
+                                </div>
+                            </div>
+
+                            <div class="col-3 border-end border-2">
+                                <div class="row">
+                                    <span class="fs-5 col-12 text-uppercase fw-bold text-black mb-3">Address</span>
+                                    <span class="fs-5 col-12" id="address" >1</span>
+                                </div>
+                            </div>
+
+                            <div class="col-2 border-end border-2">
+                                <div class="row">
+                                    <span class="fs-5 col-12 text-uppercase fw-bold text-black mb-3">Mobile</span>
+                                    <span class="fs-5 col-12" id="mobile" >1</span>
+                                </div>
+                            </div>
+
+                            <div class="col-2 border-end border-2">
+                                <div class="row">
+                                    <span class="fs-5 col-12 text-uppercase fw-bold text-black mb-3">Date Time</span>
+                                    <span class="fs-5 col-12" id="date-time" >1</span>
+                                </div>
+                            </div>
+
+                            <div class="col-3">
+                                <div class="row justify-content-end">
+                                    <button class="btn cam_button1 mt-3 col-9 text-white fw-bold text-uppercase shadow" id="viewProduct" >View Products</button>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+                <hr>
+
+            </div>
+
+
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+        <script src="asserts/js/LoadUser.js"></script>
+        <script src="asserts/js/order-history.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    </body>
+</html>

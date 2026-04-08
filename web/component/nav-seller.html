@@ -1,0 +1,49 @@
+<nav class="navbar fuser navbar-expand-lg p-2 mt-0 shadow mb-3" id="nav">
+    <div class="container-fluid ">
+
+        <a href="index.php" class="row-cols-auto d-flex align-items-center  m-0 m-lg-3 mt-lg-0 mb-lg-0 ms-0 " style="text-decoration: none;" >
+            <p class="p-0 m-0 fs-2 text-uppercase cam fw-bold">cam mart</p>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+
+        <div class="offcanvas offcanvas-end fuser" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title text-uppercase fw-bold cam" id="offcanvasNavbarLabel">cam mart</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body ">
+                <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                    <li class="nav-item nav-pro">
+                        <a class="nav-link fw-bold cam" id="home" aria-current="page" href="product-history.html">HOME</a>
+                    </li>
+
+                    <li class="nav-item nav-pro">
+                        <a class="nav-link text-black fw-bold cam" id="about" href="index.html">USER HOME</a>
+                    </li>                    
+                    <li class="nav-item nav-pro ">
+                        <a class="nav-link text-black fw-bold cam" id="cart" href="product-registration.html">ADD PRODUCT</a>
+                    </li>
+
+                    <li class="nav-item dropdown  nav-pro ">
+                        <a href="#" class="nav-link dropdown-toggle p-0 m-0" role="button" data-bs-toggle="dropdown" aria-expanded="false"></a> 
+
+                        <ul class="dropdown-menu">
+                            <li><p role="button" onclick="logout()" >Log Out</p></li>
+                        </ul>
+
+                    </li>
+
+
+                    <li class="nav-item nav-pro ">
+                        <a class="nav-link text-black " href="seller.html">SIGN IN</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </div>
+</nav>
